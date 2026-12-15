@@ -12,4 +12,8 @@
 | [1633-percentage-of-users-attended-a-contest](https://github.com/priyeshagarwal17/LeetCode-Solutions/tree/master/1633-percentage-of-users-attended-a-contest) |
 | [1757-recyclable-and-low-fat-products](https://github.com/priyeshagarwal17/LeetCode-Solutions/tree/master/1757-recyclable-and-low-fat-products) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/priyeshagarwal17/LeetCode-Solutions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/priyeshagarwal17/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
