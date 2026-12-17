@@ -10,6 +10,7 @@
 | [1174-immediate-food-delivery-ii](https://github.com/priyeshagarwal17/LeetCode-Solutions/tree/master/1174-immediate-food-delivery-ii) |
 | [1193-monthly-transactions-i](https://github.com/priyeshagarwal17/LeetCode-Solutions/tree/master/1193-monthly-transactions-i) |
 | [1211-queries-quality-and-percentage](https://github.com/priyeshagarwal17/LeetCode-Solutions/tree/main/1211-queries-quality-and-percentage/) | Easy |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/priyeshagarwal17/LeetCode-Solutions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/priyeshagarwal17/LeetCode-Solutions/tree/master/1633-percentage-of-users-attended-a-contest) |
 | [1683-invalid-tweets](https://github.com/priyeshagarwal17/LeetCode-Solutions/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/priyeshagarwal17/LeetCode-Solutions/tree/master/1757-recyclable-and-low-fat-products) |
